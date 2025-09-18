@@ -1,0 +1,40 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Community Issues Reporting System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Community Issues Reporting System</h1>
+      <div id="userBadge">Not logged in</div>
+      <button id="logoutBtn" style="display:none">Logout</button>
+    </header>
+    <aside class="sidebar">
+      <nav id="nav">
+        <div class="nav-item active" data-view="dashboard">Dashboard</div>
+        <div class="nav-item" data-view="report">Report Issue</div>
+        <div class="nav-item" data-view="myreports">My Reports</div>
+        <div class="nav-item" data-view="map">Map View</div>
+        <div class="nav-item" data-view="analytics">Analytics</div>
+        <div class="nav-item" data-view="admin" id="adminNav" style="display:none">Admin Console</div>
+        <div class="nav-item" data-view="logs">Audit Logs</div>
+      </nav>
+    </aside>
+    <main class="main">
+      <section id="view-dashboard" class="view">Dashboard content</section>
+      <section id="view-report" class="view" style="display:none">Report form here</section>
+      <section id="view-myreports" class="view" style="display:none">My reports here</section>
+      <section id="view-map" class="view" style="display:none">Map placeholder</section>
+      <section id="view-analytics" class="view" style="display:none">Analytics charts</section>
+      <section id="view-admin" class="view" style="display:none">Admin console</section>
+      <section id="view-logs" class="view" style="display:none">Audit logs</section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
